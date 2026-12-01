@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="390" viewBox="0 0 1080 390" role="img" aria-labelledby="title desc">
+<title id="title">Buffered two-pole active low-pass filter</title>
+<desc id="desc">Vs drives R1 and C1 at p1. U1 buffers p1 and drives R2 and C2 at p2. U2 senses p2 with equal feedback and ground resistors and a 2 kilohm output load.</desc>
+<rect width="1080" height="390" fill="white"/>
+<g fill="none" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M58 108 H112 M184 108 H300 M58 108 V168 M58 224 V270"/>
+  <circle cx="58" cy="196" r="28"/>
+  <path d="M230 108 V198 M214 198 H246 M214 208 H246 M230 208 V269"/>
+  <path d="M300 77 L300 190 L396 133.5 Z M396 133.5 H468"/>
+  <path d="M300 159 H275 V240 H425 V133.5"/>
+  <path d="M540 133.5 H682 M587 133.5 V212 M571 212 H603 M571 222 H603 M587 222 V269"/>
+  <path d="M682 103 L682 216 L778 159.5 Z M778 159.5 H987"/>
+  <path d="M682 185 H649 V277 H716 M788 277 H831 V159.5 M649 277 V287 M649 359 V374"/>
+  <path d="M953 159.5 V204 M953 276 V305"/>
+</g>
+<g stroke="#193449" stroke-width="3" fill="none" stroke-linejoin="round" transform="translate(112 108)"><path d="M0 0 H7 l5 -7 9 14 9 -14 9 14 9 -14 9 14 5 -7 H72"/></g>
+  <g stroke="#193449" stroke-width="3" fill="none" stroke-linejoin="round" transform="translate(468 133.5)"><path d="M0 0 H7 l5 -7 9 14 9 -14 9 14 9 -14 9 14 5 -7 H72"/></g>
+  <g stroke="#193449" stroke-width="3" fill="none" stroke-linejoin="round" transform="translate(716 277)"><path d="M0 0 H7 l5 -7 9 14 9 -14 9 14 9 -14 9 14 5 -7 H72"/></g>
+  <g stroke="#193449" stroke-width="3" fill="none" stroke-linejoin="round" transform="translate(649 287) rotate(90)"><path d="M0 0 H7 l5 -7 9 14 9 -14 9 14 9 -14 9 14 5 -7 H72"/></g>
+  <g stroke="#193449" stroke-width="3" fill="none" stroke-linejoin="round" transform="translate(953 204) rotate(90)"><path d="M0 0 H7 l5 -7 9 14 9 -14 9 14 9 -14 9 14 5 -7 H72"/></g>
+  <g><g stroke="#193449" stroke-width="3" fill="none" transform="translate(58 270)"><path d="M-13 0 H13 M-9 5 H9 M-5 10 H5"/></g>
+  <g stroke="#193449" stroke-width="3" fill="none" transform="translate(230 269)"><path d="M-13 0 H13 M-9 5 H9 M-5 10 H5"/></g>
+  <g stroke="#193449" stroke-width="3" fill="none" transform="translate(587 269)"><path d="M-13 0 H13 M-9 5 H9 M-5 10 H5"/></g>
+  <g stroke="#193449" stroke-width="3" fill="none" transform="translate(649 374)"><path d="M-13 0 H13 M-9 5 H9 M-5 10 H5"/></g>
+  <g stroke="#193449" stroke-width="3" fill="none" transform="translate(953 305)"><path d="M-13 0 H13 M-9 5 H9 M-5 10 H5"/></g>
+  </g>
+<g><g transform="translate(230 108)"><circle r="4.5" fill="#193449"/></g>
+  <g transform="translate(425 133.5)"><circle r="4.5" fill="#193449"/></g>
+  <g transform="translate(587 133.5)"><circle r="4.5" fill="#193449"/></g>
+  <g transform="translate(649 277)"><circle r="4.5" fill="#193449"/></g>
+  <g transform="translate(831 159.5)"><circle r="4.5" fill="#193449"/></g>
+  <g transform="translate(953 159.5)"><circle r="4.5" fill="#193449"/></g>
+  </g>
+<g text-anchor="middle">
+  <text x="58" y="87" font-family="Arial" font-size="21" fill="#087777" font-weight="bold">in</text><text x="145" y="79" font-family="Arial" font-size="21" fill="#193449">R1  10 kΩ</text><text x="230" y="87" font-family="Arial" font-size="21" fill="#087777" font-weight="bold">p1</text>
+  <text x="58" y="190" font-family="Arial" font-size="23" fill="#193449" font-weight="bold">+</text><text x="58" y="216" font-family="Arial" font-size="23" fill="#193449" font-weight="bold">−</text><text x="107" y="200" font-family="Arial" font-size="21" fill="#193449">Vs</text><text x="110" y="226" font-family="Arial" font-size="20" fill="#193449">0.5 V</text>
+  <text x="181" y="237" font-family="Arial" font-size="20" fill="#193449">C1</text><text x="181" y="262" font-family="Arial" font-size="20" fill="#193449">100 nF</text>
+  <text x="316" y="116" font-family="Arial" font-size="23" fill="#193449" font-weight="bold">+</text><text x="316" y="166" font-family="Arial" font-size="23" fill="#193449" font-weight="bold">−</text><text x="343" y="140" font-family="Arial" font-size="21" fill="#193449">U1</text><text x="425" y="114" font-family="Arial" font-size="21" fill="#087777" font-weight="bold">buf</text>
+  <text x="504" y="98" font-family="Arial" font-size="21" fill="#193449">R2  10 kΩ</text><text x="588" y="113" font-family="Arial" font-size="21" fill="#087777" font-weight="bold">p2</text><text x="536" y="216" font-family="Arial" font-size="20" fill="#193449">C2</text><text x="532" y="241" font-family="Arial" font-size="20" fill="#193449">100 nF</text>
+  <text x="698" y="142" font-family="Arial" font-size="23" fill="#193449" font-weight="bold">+</text><text x="698" y="193" font-family="Arial" font-size="23" fill="#193449" font-weight="bold">−</text><text x="725" y="167" font-family="Arial" font-size="21" fill="#193449">U2</text>
+  <text x="974" y="137" font-family="Arial" font-size="21" fill="#087777" font-weight="bold">out</text><text x="623" y="258" font-family="Arial" font-size="21" fill="#087777" font-weight="bold">fb</text>
+  <text x="751" y="254" font-family="Arial" font-size="21" fill="#193449">Rf  10 kΩ</text><text x="723" y="338" font-family="Arial" font-size="21" fill="#193449">Rg  10 kΩ</text><text x="1013" y="236" font-family="Arial" font-size="21" fill="#193449">RL</text><text x="1013" y="260" font-family="Arial" font-size="21" fill="#193449">2 kΩ</text>
+</g>
+</svg>
